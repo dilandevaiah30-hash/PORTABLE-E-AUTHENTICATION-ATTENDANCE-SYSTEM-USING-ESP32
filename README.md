@@ -1,0 +1,2 @@
+# PORTABLE-E-AUTHENTICATION-ATTENDANCE-SYSTEM-USING-ESP32
+A portable e-authentication attendance system uses an ESP32 with a fingerprint sensor to securely record attendance. It authenticates users biometrically, prevents proxy entries, timestamps records using RTC, and uploads real-time data to a cloud database, making it reliable, portable, and efficient for academic and professional environments.
